@@ -1,0 +1,9 @@
+# Textbooks (copyrighted, keep local)
+*.pdf
+
+# Generated plots
+*.png
+
+# OS / Python junk
+.DS_Store
+__pycache__/
